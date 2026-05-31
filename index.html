@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SkillUp Training Academy</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f4f6f9;
+    color:#333;
+}
+
+/* Header */
+
+header{
+    background:#0f172a;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 2px 10px rgba(0,0,0,0.2);
+}
+
+nav{
+    width:90%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 0;
+}
+
+.logo{
+    color:white;
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-size:16px;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#38bdf8;
+}
+
+/* Hero Section */
+
+.hero{
+    height:90vh;
+    background:
+    linear-gradient(rgba(0,0,0,0.6),
+    rgba(0,0,0,0.6)),
+    url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1600&q=80');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero-content{
+    max-width:800px;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:22px;
+    margin-bottom:30px;
+}
+
+.btn{
+    display:inline-block;
+    background:#0ea5e9;
+    color:white;
+    padding:15px 35px;
+    text-decoration:none;
+    border-radius:50px;
+    font-size:18px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#0284c7;
+}
+
+/* Courses */
+
+#courses{
+    padding:80px 10%;
+    text-align:center;
+}
+
+#courses h2{
+    font-size:40px;
+    margin-bottom:15px;
+    color:#0f172a;
+}
+
+.section-text{
+    margin-bottom:40px;
+    color:#666;
+}
+
+.course-container{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+.course{
+    background:white;
+    width:320px;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.4s;
+}
+
+.course:hover{
+    transform:translateY(-10px);
+}
+
+.course h3{
+    color:#0ea5e9;
+    margin-bottom:15px;
+}
+
+.course p{
+    margin:10px 0;
+    line-height:1.6;
+}
+
+/* Footer */
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:30px 20px;
+}
+
+footer a{
+    color:#38bdf8;
+    text-decoration:none;
+    margin:0 10px;
+}
+
+footer a:hover{
+    text-decoration:underline;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Header -->
+
+<header>
+<nav>
+<div class="logo">SkillUp Academy</div>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#courses">Courses</a></li>
+<li><a href="#footer">Contact</a></li>
+</ul>
+</nav>
+</header>
+
+<!-- Hero Section -->
+
+<section class="hero" id="home">
+<div class="hero-content">
+<h1>Empowering Your Future Through Learning</h1>
+<p>Professional Training Programs Designed to Build Skills, Boost Careers, and Create Opportunities.</p>
+<a href="#courses" class="btn">Enroll Now</a>
+</div>
+</section>
+
+<!-- Courses Section -->
+
+<section id="courses">
+
+<h2>Our Training Courses</h2>
+
+<p class="section-text">
+Choose the course that matches your skill level and career goals.
+</p>
+
+<div class="course-container">
+
+<div class="course">
+<h3>Beginner Course</h3>
+<p><strong>Duration:</strong> 2 Months</p>
+<p><strong>Fee:</strong> $100</p>
+<p>
+Learn the fundamentals and build a strong foundation through practical exercises and guided lessons.
+</p>
+</div>
+
+<div class="course">
+<h3>Intermediate Course</h3>
+<p><strong>Duration:</strong> 4 Months</p>
+<p><strong>Fee:</strong> $200</p>
+<p>
+Develop advanced skills with real-world projects, case studies, and hands-on experience.
+</p>
+</div>
+
+<div class="course">
+<h3>Advanced Course</h3>
+<p><strong>Duration:</strong> 6 Months</p>
+<p><strong>Fee:</strong> $350</p>
+<p>
+Master industry-level techniques and become job-ready with expert-led professional training.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- Footer -->
+
+<footer id="footer">
+
+<p>&copy; 2026 SkillUp Training Academy. All Rights Reserved.</p>
+
+<br>
+
+<p>
+<a href="#home">Home</a> |
+<a href="#courses">Courses</a> |
+<a href="#footer">Contact</a>
+</p>
+
+</footer>
+
+</body>
+</html>
